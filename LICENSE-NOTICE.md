@@ -1,6 +1,6 @@
 # 專案授權狀態
 
-MIT License
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 Copyright (c) 2026 ivanlai-2007
 
